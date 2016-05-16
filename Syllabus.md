@@ -73,18 +73,18 @@ We'll be using Slack to facilitate communication about the class, but important 
 
 |--Date--|Assignment Due by 5 p.m. (Central)|Points|
 |--------|--------------------------------------|------|
-|Jan. 21|[Slack and Github]|10|
-|Feb. 4|[Your first site]|25|
-|Feb. 12|[Your first styled site]|25|
-|Feb. 19|[Met with group and created #Group-Channel]|10|
-|Feb. 22|[Usability study]|150|
-|Feb. 29|[Creative brief]|50|
-|March 4|[Storyboards and Mockups]|105|
-|March 15|[First Drafts]|100|
-|April 20|[Second Drafts]|100|
-|April 25|[Second Draft Critiques]|25|
-|May 9|[Final Project Presentation]|300|
-|May 9|[Participation]|100|
+|XXX|[Slack and Github]|10|
+|XXX|[Your first site]|25|
+|XXX|[Your first styled site]|25|
+|XXX|[Met with group and created #Group-Channel]|10|
+|XXX|[Usability study]|150|
+|XXX|[Creative brief]|50|
+|XXX|[Storyboards and Mockups]|105|
+|XXX|[First Drafts]|100|
+|XXX|[Second Drafts]|100|
+|XXX|[Second Draft Critiques]|25|
+|XXX|[Final Project Presentation]|300|
+|XXX|[Participation]|100|
 
 ### Grade breakdown
 
@@ -128,24 +128,34 @@ The following grading system will be used for both undergraduates and grad stude
 * 59 and below, F.
 
 #### Classroom technology
-Our class is held in a computer lab, and you are welcome to bring your laptop to class. We will be using computers to work through examples and teach coding. In addition we realize technology can help you follow discussions. You may take notes on my computer, tweet observations of what people around me are saying, save bookmarks to links mentioned and look up answers to questions raised. That’s fine during most of our classes. But if we sense that you’re routinely distracted from what’s going on in class, we’ll call you on it.
+Our class is held in a computer lab, and you are welcome to bring your laptop to class. We will be using computers to work through examples and teach coding. In addition we realize technology can help you follow discussions. You may take notes on my computer, tweet observations of what people around us are saying, save bookmarks to links mentioned and look up answers to questions raised. That’s fine during most of our classes. But if we sense that you’re routinely distracted from what’s going on in class, we’ll call you on it.
 
 #### Extra credit
-This course will have two, small extra credit assignments, to be posted later in the semester. 
+This course will have three small extra credit assignments, to be posted later in the semester. You can complete two of the three, for a total of 40 points extra credit (4 percent of your grade). 
+
+### Late Work Policy 
+You will lose one letter grade, 10 percent of the total points possible, for each day an assignment is late. After 10 days, late work will receive no credit even if turned in. If you have an event that conflicts with an assignment due date, you may ask your instructor for an altered deadline *in advance of the due date*. 
 
 #### Academic Honesty
 Academic honesty is fundamental to the activities and principles of a university. All members of the academic community must be confident that each person's work has been responsibly and honorably acquired, developed and presented. Any effort to gain an advantage not given to all students is dishonest whether or not the effort is successful. The academic community regards breaches of the academic integrity rules as extremely serious matters. Sanctions for such a breach may include academic sanctions from the instructor, including failing the course for any violation, to disciplinary sanctions ranging from probation to expulsion.
 
 Academic misconduct includes but is not limited to the following:
 
-*Use of materials from another author without citation or attribution.
-*Use of verbatim materials from another author without citation or attribution.
-*Extensive use of materials from past assignments without permission of your instructor.
-*Extensive use of materials from assignments in other classes without permission of your instructor.
-*Fabricating information in news or feature stories, whether for publication or not.
-*Fabricating sources in news or feature stories, whether for publication or not.
-*Fabricating quotes in news or feature stories, whether for publication or not.
-*Lack of full disclosure or permission from editors when controversial reportorial techniques, such as going undercover to get news, are used.
+* Use of materials from another author without citation or attribution.
+
+* Use of verbatim materials from another author without citation or attribution.
+
+* Extensive use of materials from past assignments without permission of your instructor.
+
+* Extensive use of materials from assignments in other classes without permission of your instructor.
+
+* Fabricating information in news or feature stories, whether for publication or not.
+
+* Fabricating sources in news or feature stories, whether for publication or not.
+
+* Fabricating quotes in news or feature stories, whether for publication or not.
+
+* Lack of full disclosure or permission from editors when controversial reportorial techniques, such as going undercover to get news, are used.
 
 When in doubt about plagiarism, paraphrasing, quoting or collaboration, consult with your instructor. For closed-book exams and exercises, academic misconduct includes conferring with other class members, copying or reading someone else's test and using notes and materials without prior permission of the instructor. For open-book exams and exercises, academic misconduct includes copying or reading someone else's work.
 
