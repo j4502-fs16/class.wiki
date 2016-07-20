@@ -4,7 +4,7 @@
 
 Section 1: 9:30 - 10:45 a.m. Tuesday/Thursday, 45 Walter Williams
 
-Section 2: 3:30-4:45 Monday/Wednesday, 45 Walter Williams
+Section 2: 3:30 - 4:45 Monday/Wednesday, 45 Walter Williams
 
 #### Instructors
 
@@ -14,7 +14,7 @@ Office: 207 Lee Hills Hall
 
 Office phone: 573-882-5057; cellphone: 573-268-5759
 
-Office hours: 11-noon Tuesdays and by appointment. Slack and email are also good ways to get me. 
+Office hours: 11-noon Tuesdays and by appointment. Slack and email are also good ways to get me.
 
 Email: weirr@missouri.edu
 
@@ -32,7 +32,7 @@ Class participation is **required** in this course. You are expected to give **c
 
 ### Communication
 
-We'll be using Slack to facilitate communication about the class, but important announcements will also be posted via email as well as on our [class Slack channel](https://j4502-ss16.slack.com). We'll use Canvas for grading, as neither this site nor Slack are FERPA-compliant. Any communication about absences, grades, etc. should be done with the course instructors via email. 
+We'll be using Slack to facilitate communication about the class, but important announcements will also be posted via email as well as on our [class Slack channel](https://j4502-ss16.slack.com). We'll use Canvas for grading, as neither this site nor Slack are FERPA-compliant. Any communication about absences, grades, etc. should be done with the course instructors via email.
 
 ### Course schedule
 
@@ -98,7 +98,7 @@ We'll be using Slack to facilitate communication about the class, but important 
 |Final project (individual grade)|150|15%|
 |Total points available|1,000|100%|
 
-#### Text Requirements 
+#### Text Requirements
 
 **Required**
 - Subscription to [Treehouse](https://teamtreehouse.com/)
@@ -110,18 +110,18 @@ Attendance is required. You are allowed to miss 2 class periods before it starts
 
 Note: the final is a huge part of your grade. If you do well on the assignments leading up to it, you will most likely do well in this course.
 
-#### Grading Policy for Undergraduate and Graduate Students 
+#### Grading Policy for Undergraduate and Graduate Students
 
-The following grading system will be used for both undergraduates and grad students. That is, graduate students will have +/- grading. 
+The following grading system will be used for both undergraduates and grad students. That is, graduate students will have +/- grading.
 
-* 93-100 A 
-* 90-92 A- 
-* 88-89 B+ 
-* 82-87 B 
-* 80-81 B- 
-* 78-79 C+ 
-* 72-77 C 
-* 70-71 C- 
+* 93-100 A
+* 90-92 A-
+* 88-89 B+
+* 82-87 B
+* 80-81 B-
+* 78-79 C+
+* 72-77 C
+* 70-71 C-
 * 68-69 D+
 * 62-67 D
 * 60-61 D-
@@ -131,10 +131,10 @@ The following grading system will be used for both undergraduates and grad stude
 Our class is held in a computer lab, and you are welcome to bring your laptop to class. We will be using computers to work through examples and teach coding. In addition we realize technology can help you follow discussions. You may take notes on my computer, tweet observations of what people around us are saying, save bookmarks to links mentioned and look up answers to questions raised. That’s fine during most of our classes. But if we sense that you’re routinely distracted from what’s going on in class, we’ll call you on it.
 
 #### Extra credit
-This course will have three small extra credit assignments, to be posted later in the semester. You can complete two of the three, for a total of 40 points extra credit (4 percent of your grade). 
+This course will have three small extra credit assignments, to be posted later in the semester. You can complete two of the three, for a total of 40 points extra credit (4 percent of your grade).
 
-### Late Work Policy 
-You will lose one letter grade, 10 percent of the total points possible, for each day an assignment is late. After 10 days, late work will receive no credit even if turned in. If you have an event that conflicts with an assignment due date, you may ask your instructor for an altered deadline *in advance of the due date*. 
+### Late Work Policy
+You will lose one letter grade, 10 percent of the total points possible, for each day an assignment is late. After 10 days, late work will receive no credit even if turned in. If you have an event that conflicts with an assignment due date, you may ask your instructor for an altered deadline *in advance of the due date*.
 
 #### Academic Honesty
 Academic honesty is fundamental to the activities and principles of a university. All members of the academic community must be confident that each person's work has been responsibly and honorably acquired, developed and presented. Any effort to gain an advantage not given to all students is dishonest whether or not the effort is successful. The academic community regards breaches of the academic integrity rules as extremely serious matters. Sanctions for such a breach may include academic sanctions from the instructor, including failing the course for any violation, to disciplinary sanctions ranging from probation to expulsion.
@@ -162,7 +162,7 @@ When in doubt about plagiarism, paraphrasing, quoting or collaboration, consult 
 #### Classroom Misconduct
 Classroom misconduct is defined by the University of Missouri’s collected rules and regulations are also outlined in the M-Book Student Code of Conduct.  
 
-Classroom misconduct can include obstruction or disruption of teaching, such as late arrival or early departure or failure to turn off mobile devices unless otherwise instructed. 
+Classroom misconduct can include obstruction or disruption of teaching, such as late arrival or early departure or failure to turn off mobile devices unless otherwise instructed.
 
 Classroom misconduct can also include misuse of computing resources, harassment, bullying, physical abuse or safety threats; theft; property damage; disruptive, lewd or obscene conduct; abuse of computer time; repeated failure to attend class when attendance is required; and repeated failure to participate or respond in class when class participation is required.       
 
@@ -171,7 +171,7 @@ Classroom misconduct can also include misuse of computing resources, harassment,
 Under MU policy, your instructor has the right to ask for your removal from the course for misconduct, disruptive behavior or excessive absences. The instructor then has the right to issue a grade of withdraw, withdraw failing or F. The instructor alone is responsible for assigning the grade in such circumstances.
 
 #### Dishonesty and Misconduct Reporting Procedures
-MU faculty are required to report all instances of academic dishonesty or classroom misconduct to the appropriate campus officials. Allegations of classroom misconduct must be reported to MU’s Office of Student Conduct. Allegations of academic misconduct must be reported to MU's Office of the Provost. 
+MU faculty are required to report all instances of academic dishonesty or classroom misconduct to the appropriate campus officials. Allegations of classroom misconduct must be reported to MU’s Office of Student Conduct. Allegations of academic misconduct must be reported to MU's Office of the Provost.
 
 ####Professional Standards and Ethics
 The School of Journalism is committed to the highest standards of academic and professional ethics and expects its students to adhere to those standards. Students should be familiar with the Code of Ethics of the Society of Professional Journalists and adhere to its restrictions. Students are expected to observe strict honesty in academic programs and as representatives of school-related media. Should any student be guilty of plagiarism, falsification, misrepresentation or other forms of dishonesty in any assigned work, that student may be subject to a failing grade from the instructor and such disciplinary action as may be necessary under University regulations.
@@ -180,8 +180,8 @@ The School of Journalism is committed to the highest standards of academic and p
 
 University of Missouri System Executive Order No. 38 lays out principles regarding the sanctity of classroom discussions at the university. The policy is described fully in Section 200.015 of the Collected Rules and Regulations. In this class, students may make audio or video recordings of course activity unless specifically prohibited by the faculty member. However, the redistribution of audio or video recordings of statements or comments from the course to individuals who are not students in the course is prohibited without the express permission of the faculty member and of any students who are recorded. Students found to have violated this policy are subject to discipline in accordance with provisions of section 200.020 of the Collected Rules and Regulations of the University of Missouri pertaining to student conduct matters.
 
-#### Title IX Information: 
-The University of Missouri prohibits all forms of sex or gender discrimination, including sex-based violence.  If you or someone you know has experienced sex discrimination or been harassed or assaulted, you can get help at the Relationship & Sexual Violence Prevention (RSVP) Center, a confidential resource, at [rsvp@missouri.edu](mailto:rsvp@missouri.edu) or (573) 882-6638, or go to [www.rsvp.missouri.edu](http://www.rsvp.missouri.edu).  You can also contact the Title IX Office ([title9@missouri.edu](mailto:title9@missouri.edu) ); (573) 882-3880; or [www.title9.missouri.edu](www.title9.missouri.edu) ). Because we care about our community, Mizzou employees are required to report all incidents of sex discrimination to the Title IX Office. 
+#### Title IX Information:
+The University of Missouri prohibits all forms of sex or gender discrimination, including sex-based violence.  If you or someone you know has experienced sex discrimination or been harassed or assaulted, you can get help at the Relationship & Sexual Violence Prevention (RSVP) Center, a confidential resource, at [rsvp@missouri.edu](mailto:rsvp@missouri.edu) or (573) 882-6638, or go to [www.rsvp.missouri.edu](http://www.rsvp.missouri.edu).  You can also contact the Title IX Office ([title9@missouri.edu](mailto:title9@missouri.edu) ); (573) 882-3880; or [www.title9.missouri.edu](www.title9.missouri.edu) ). Because we care about our community, Mizzou employees are required to report all incidents of sex discrimination to the Title IX Office.
 
 #### Students with Disabilities:
 If you anticipate barriers related to the format or requirements of this course, if you have emergency medical information to share with me, or if you need to make arrangements in case the building must be evacuated, please let me know as soon as possible.
@@ -199,22 +199,35 @@ All students will have the opportunity to submit an anonymous evaluation of the 
 ####Professional Values and Competencies:
 The Accrediting Council on Education in Journalism and Mass Communications requires that, irrespective of their particular specialization, all graduates should be aware of certain core values and competencies. In this class, we will focus particularly on competencies that ensure students will be able to:
 
-* demonstrate an understanding of gender, race, ethnicity, sexual orientation and, as appropriate, other forms of diversity in domestic society in relation to mass communications; 
+* demonstrate an understanding of gender, race, ethnicity, sexual orientation and, as appropriate, other forms of diversity in domestic society in relation to mass communications;
+
 * demonstrate an understanding of the diversity of peoples and cultures and of the significance and impact of mass communications in a global society;
+
 * understand concepts and apply theories in the use and presentation of images and information;
+
 * demonstrate an understanding of professional ethical principles and work ethically in pursuit of truth, accuracy, fairness and diversity;
+
 * think critically, creatively and independently;
+
 * critically evaluate their own work and that of others for accuracy and fairness, clarity, appropriate style and grammatical correctness;
+
 * apply basic numerical and statistical concepts;
+
 * apply current tools and technologies appropriate for the communications professions in which they work, and to understand the digital world.
 
 ####Class Prerequisites
 
 You need to have taken at least one of these classes, or receive consent from the instructor:
-* 4802 (Fundamentals of Convergence)	
+* 4802 (Fundamentals of Convergence)
+
 * 4226 (Strategic Design)
-* 4508 (Infographics)	
+
+* 4508 (Infographics)
+
 * 4406 (News Editing)
-* 4506 (Magazine Design)	
+
+* 4506 (Magazine Design)
+
 * 4300 (Broadcast 1)
+
 * 4560 (Staff Photojournalism)
