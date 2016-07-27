@@ -11,6 +11,7 @@
 * [A9: First Drafts](https://github.com/j4502-fs16/class/wiki/Assignment-%239:-First-Drafts)
 * [A13: Second Drafts](https://github.com/j4502-fs16/class/wiki/Assignment-%2313:-Second-Drafts)
 * [A14: Second Draft Critique](https://github.com/j4502-fs16/class/wiki/Assignment-%2314:-Second-Draft-Critique)
+* [Final Project](https://github.com/j4502-fs16/class/wiki/Final-Project)
 * [Graduate Component](https://github.com/j4502-fs16/class/wiki/Graduate-component)
 
 ***
