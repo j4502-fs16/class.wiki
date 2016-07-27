@@ -2,6 +2,8 @@
 
 This assignment will teach you how to add CSS (the stylesheet language) to your original website. By the end of this assignment, you'll have a styled version of your index.html file. 
 
+Your site at this stage should be designed for mobile only. In Assignment 10, we'll use Flexbox to expand it to larger screen sizes.
+
 ### Due date
 
 This is due by 5 p.m. on Friday, Sept. 16, 2016 
@@ -18,7 +20,7 @@ Only change to your content: Add a link to assignment 2 (your unstyled site).
 
 Style your content using CSS, in an external stylesheet. You must include:
 
-* Positioning: Put your content in two columns (ex: main content and a sidebar). Center your columns in the browser window
+* Positioning: Center your content in the browser window
 
 * Type: change in type: size, weight, color, alignment. You must use system fonts and define a font stack (see references on delicious to tell what's a web safe font). Define a font style for paragraphs and headings.
 
@@ -26,7 +28,7 @@ Style your content using CSS, in an external stylesheet. You must include:
 
 * Image: remove the border from your linked image (don’t forget this one; it doesn’t show up by default on most Mac browsers).
 
-* Navigation: remove bullets from navigation. Display horizontally.
+* Navigation: remove bullets from navigation.
 
 * Background: Give something on the page a background color or background image
 
@@ -34,7 +36,7 @@ You must validate your HTML and CSS.
 
 You must use an external style sheet.
 
-**Note: We are not grading your site on how well it's designed — really.** This assignment is just to make sure you know how to style and position content using CSS.
+**Note: We are not grading your site on how well it's designed — really.** This assignment is just to make sure you know how to style content using CSS.
 
 ###Grading:
 
@@ -42,10 +44,8 @@ All required content there — this is everything from assignment 1, plus a link
 
 CSS (18 points) This includes:
 * styled using an external style sheet — no inline styles
-* content in two columns (it's ok if you have a header/footer outside of the columns)
-* columns centered in browser
 * type style defined: size, color, weight, alignment
-* you use system fonts defined in a  font stack
+* you use system fonts defined in a font stack
 * paragraph type style defined, heading type style defined
 * changed the default link style and defined active, hover, visited
 * removed border from image
@@ -54,7 +54,7 @@ CSS (18 points) This includes:
 
 Code validates — XHTML and CSS (5 points)
 
-Total: 25 points 
+Total: 35 points 
 
 ###Turning it in
 
