@@ -63,7 +63,7 @@ We'll be using Slack to facilitate communication about the class, but important 
 |12|Nov. 9/10|jQuery|[Javascript assignment due Nov. 11]|
 |13|Nov. 14/15|Work day for second drafts|
 |13|Nov. 16/17|Present second drafts.|[Second drafts]|
-|N/A|Thanksgiving Break. Throw a party. :poultry_leg:||
+|N/A|Nov. 21-25|Thanksgiving break.Throw a party. :poultry_leg:||
 |14|Nov. 28/29|Panel of journalists/alums||[Second draft critiques]|
 |14|Nov. 30/Dec. 1|Data, mapping, new tools from Google news|[Data, mapping assignment]|
 |15|Dec. 5/6|Final questions and wrapups||
@@ -107,7 +107,7 @@ We'll be using Slack to facilitate communication about the class, but important 
 #### Text Requirements
 
 **Required**
-- Subscription to [Treehouse](https://teamtreehouse.com/)
+- Course tracks on [CodeAcademy](https://www.codecademy.com)
 - [How to Code in HTML5 and CSS3](http://howtocodeinhtml.com)
 - [Don't Make Me Think, Revisited](http://www.amazon.com/Dont-Make-Think-Revisited-Usability/dp/0321965515/ref=sr_1_1?ie=UTF8&qid=1445545539&sr=8-1&keywords=don't+make+me+think+by+krug)
 
