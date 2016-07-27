@@ -74,33 +74,32 @@ We'll be using Slack to facilitate communication about the class, but important 
 
 |--Date--|Assignment Due by 5 p.m. (Central)|Points|
 |--------|--------------------------------------|------|
-|Aug. 26|[A1: Slack and Github]|10|
-|Sept. 9|[A2: Your first site]|25|
-|Sept. 16|[A3: Your first styled site]|35|
-|Sept. 19|[A4: Met with group and created #Group-Channel]|10|
-|Sept. 23|[A5: Type and color]|40|
-|Sept. 30|[A6: Usability study]|100|
-|Oct. 3|[A7: Creative brief]|50|
-|Oct. 7|[A8: Storyboards and Mockups]|75|
-|Oct. 17|[A9: First Drafts]|75|
-|Oct. 28|[A10: Flexbox]|50|
-|Nov. 4|[A11: Responsive Design]|50|
+|Aug. 26|[A1: Slack and Github](https://github.com/j4502-fs16/class/wiki/Assignment-%231:-Join-Slack-and-Github)|10|
+|Sept. 9|[A2: Your first site](https://github.com/j4502-fs16/class/wiki/Assignment-%232:-Build-Your-First-Website)|25|
+|Sept. 16|[A3: Your first styled site](https://github.com/j4502-fs16/class/wiki/Assignment-%233:-Your-first-styled-website)|35|
+|Sept. 19|[A4: Met with group and created #Group-Channel](https://github.com/j4502-fs16/class/wiki/Assignment-%234:-Meet-with-group,-create-channel)|10|
+|Sept. 23|[A5: Type and color](https://github.com/j4502-fs16/class/wiki/Assignment-%235:-Type-and-color)|40|
+|Sept. 30|[A6: Usability study](https://github.com/j4502-fs16/class/wiki/Assignment-%236:-Usability-Study)|100|
+|Oct. 3|[A7: Creative brief](https://github.com/j4502-fs16/class/wiki/Assignment-%237:-Creative-Brief-and-Style-Guide)|50|
+|Oct. 7|[A8: Storyboards and Mockups](https://github.com/j4502-fs16/class/wiki/Assignment-%238:-Storyboards-and-Mockups)|75|
+|Oct. 17|[A9: First Drafts](https://github.com/j4502-fs16/class/wiki/Assignment-%239:-First-Drafts)|75|
+|Oct. 28|[A10: Flexbox](https://github.com/j4502-fs16/class/wiki/Assignment-%2310:-Flexbox)|50|
+|Nov. 4|[A11: Responsive Design](https://github.com/j4502-fs16/class/wiki/Assignment-%2311:-Responsive-Design)|50|
 |Nov. 11|[A12: Javascript]|20|
-|Nov. 16|[A13: Second Drafts]|75|
-|Nov. 28|[A14: Second Draft Critiques]|25|
+|Nov. 16|[A13: Second Drafts](https://github.com/j4502-fs16/class/wiki/Assignment-%2313:-Second-Drafts)|75|
+|Nov. 28|[A14: Second Draft Critiques](https://github.com/j4502-fs16/class/wiki/Assignment-%2314:-Second-Draft-Critique)|25|
 |Dec. 2|[A15: Data and Mapping]|10|
-|Dec. 12|[A16: Final Project Presentation]|250|
-|Dec. 12|[Participation]|100|
+|Dec. 12|[A16: Final Project Presentation](https://github.com/j4502-fs16/class/wiki/Final-Project)|250|
+|Dec. 12|[Participation](https://github.com/j4502-fs16/class/wiki/Assignment-%230:-Participation)|100|
 
 ### Grade breakdown
 
 |Task|Points|% of Grade|
 |--------|--------------------------------------|------|
-|Small assignments|250|25%|
-|Usability test|150|15%|
-|Website drafts|200|20%|
+|Individual assignments|375|37.5%|
+|Group assignments and website drafts|275|27.5%|
 |Class participation and attendance|100|10%|
-|Final project (group grade)|150|15%|
+|Final project (group grade)|100|10%|
 |Final project (individual grade)|150|15%|
 |Total points available|1,000|100%|
 
