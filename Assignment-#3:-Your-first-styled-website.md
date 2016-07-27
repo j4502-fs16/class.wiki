@@ -10,7 +10,7 @@ This is due by 5 p.m. on Friday, Sept. 16, 2016
 
 ### Points possible
 
-25
+35
 
 ### Steps to take:
 
@@ -40,9 +40,9 @@ You must use an external style sheet.
 
 ###Grading:
 
-All required content there — this is everything from assignment 1, plus a link to your old index.html. All your links must work. (2 points)
+All required content there — this is everything from assignment 1, plus a link to your old index.html. All your links must work. (5 points)
 
-CSS (18 points) This includes:
+CSS (25 points) This includes:
 * styled using an external style sheet — no inline styles
 * type style defined: size, color, weight, alignment
 * you use system fonts defined in a font stack
