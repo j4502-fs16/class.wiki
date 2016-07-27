@@ -74,22 +74,22 @@ We'll be using Slack to facilitate communication about the class, but important 
 
 |--Date--|Assignment Due by 5 p.m. (Central)|Points|
 |--------|--------------------------------------|------|
-|Aug. 26|[Slack and Github]|10|
-|Sept. 9|[Your first site]|25|
-|Sept. 16|[Your first styled site]|25|
-|Sept. 19|[Met with group and created #Group-Channel]|10|
-|Sept. 23|[Type and color]|50|
-|Sept. 30|[Usability study]|100|
-|Oct. 3|[Creative brief]|50|
-|Oct. 7|[Storyboards and Mockups]|75|
-|Oct. 17|[First Drafts]|75|
-|Oct. 28|[Flexbox]|50|
-|Nov. 4|[Responsive Design]|50|
-|Nov. 11|[Javascript]|20|
-|Nov. 16|[Second Drafts]|75|
-|Nov. 28|[Second Draft Critiques]|25|
-|Dec. 2|[Data and Mapping]|10|
-|Dec. 12|[Final Project Presentation]|250|
+|Aug. 26|[A1: Slack and Github]|10|
+|Sept. 9|[A2: Your first site]|25|
+|Sept. 16|[A3: Your first styled site]|25|
+|Sept. 19|[A4: Met with group and created #Group-Channel]|10|
+|Sept. 23|[A5: Type and color]|50|
+|Sept. 30|[A6: Usability study]|100|
+|Oct. 3|[A7: Creative brief]|50|
+|Oct. 7|[A8: Storyboards and Mockups]|75|
+|Oct. 17|[A9: First Drafts]|75|
+|Oct. 28|[A10: Flexbox]|50|
+|Nov. 4|[A11: Responsive Design]|50|
+|Nov. 11|[A12: Javascript]|20|
+|Nov. 16|[A13: Second Drafts]|75|
+|Nov. 28|[A14: Second Draft Critiques]|25|
+|Dec. 2|[A15: Data and Mapping]|10|
+|Dec. 12|[A16: Final Project Presentation]|250|
 |Dec. 12|[Participation]|100|
 
 ### Grade breakdown
