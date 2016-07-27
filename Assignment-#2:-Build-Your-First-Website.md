@@ -2,6 +2,8 @@
 
 This assignment will teach you how to clone items from a repository, use a text editor, make changes in the editor, save them, commit changes to your repository, sync it, then publish it online. At the end of the assignment, you'll have a page hosted on Github Pages. 
 
+This is the page you'll continue to build on throughout the semester. You will start with the required content below, but you may add or change what you have on this site as the semester. This could become the beginning of a portfolio site or it could be a site with almost all lorem ipsum text. The idea is to give you a platform for applying the skills taught in class on your own. How useful you make the site for yourself going forward is up to you.
+
 ### Due date
 
 This is due by 5 p.m. on Friday Sept. 9, 2016.
