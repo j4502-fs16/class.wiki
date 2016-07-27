@@ -5,6 +5,7 @@
 * [A2: Your first website](https://github.com/j4502-fs16/class/wiki/Assignment-%232:-Build-Your-First-Website)
 * [A3: Your first styled website](https://github.com/j4502-fs16/class/wiki/Assignment-%233:-Your-first-styled-website)
 * [A4: Meet with group, create group channel](https://github.com/j4502-fs16/class/wiki/Assignment-%234:-Meet-with-group,-create-channel)
+* [A6: Usability study](https://github.com/j4502-fs16/class/wiki/Assignment-%236:-Usability-Study)
 * [Graduate Component](https://github.com/j4502-fs16/class/wiki/Graduate-component)
 
 ***
