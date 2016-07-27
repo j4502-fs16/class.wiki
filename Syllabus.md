@@ -46,7 +46,7 @@ We'll be using Slack to facilitate communication about the class, but important 
 |4|Sept. 12/13|CSS||
 |4|Sept. 14/15|Build your first styled web page!|[Styled site]|
 |5|Sept. 19/20|Color, contrast, balance||
-|5|Sept. 21/22|Typography|[Meet with group]|
+|5|Sept. 21/22|Typography|[Meet with group][Type and color assignment]|
 |6|Sept. 26/27|Usability||
 |6|Sept. 28/29|Usability|[Usability study]|
 |7|Oct. 3/4|HTML5|[Creative Brief]|
@@ -55,17 +55,17 @@ We'll be using Slack to facilitate communication about the class, but important 
 |8|Oct. 12/13|Workday for first drafts||
 |9|Oct. 17/18|Present first drafts|[First drafts]|
 |9|Oct. 19/20|Intro to Flexbox||
-|10|Oct. 24/25|Advanced Flexbox|[individual assignment tba]|
-|10|Oct. 26/27|CSS3 animations|[individual assignment tba]|
+|10|Oct. 24/25|Advanced Flexbox||
+|10|Oct. 26/27|CSS3 animations|[Flexbox assignment due 28th]|
 |11|Oct. 31/Nov. 1|Responsive design/media queries||
-|11|Nov. 2/3|Responsive design/media queries||
+|11|Nov. 2/3|Responsive design/media queries|[Responsive design assignment]|
 |12|Nov. 7/8|Javascript||
-|12|Nov. 9/10|jQuery|[individual assignment tba]|
+|12|Nov. 9/10|jQuery|[Javascript assignment due Nov. 11]|
 |13|Nov. 14/15|Work day for second drafts|
 |13|Nov. 16/17|Present second drafts.|[Second drafts]|
 |N/A|Thanksgiving Break. Throw a party. :poultry_leg:||
 |14|Nov. 28/29|Panel of journalists/alums||[Second draft critiques]|
-|14|Nov. 30/Dec. 1|Data, mapping, new tools from Google news||
+|14|Nov. 30/Dec. 1|Data, mapping, new tools from Google news|[Data, mapping assignment]|
 |15|Dec. 5/6|Final questions and wrapups||
 |15|Dec. 7/8|Final questions and wrapups||
 |Finals|10 a.m.-noon Monday, December 12|Final presentations! :heart_eyes_cat: **Attendance at the final is mandatory.**|[Final assignment]|
