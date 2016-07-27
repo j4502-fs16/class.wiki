@@ -38,8 +38,8 @@ We'll be using Slack to facilitate communication about the class, but important 
 
 |Week|--Week Of--|Topic|Due|
 |---|---|---|---|
-|1|Aug. 22/23|Lecture: Intro to course, review syllabus and go over course expectations.|[Join Slack and Github]|
-|1|Aug. 24/25|Introduction to HTML||
+|1|Aug. 22/23|Lecture: Intro to course, review syllabus and go over course expectations.||
+|1|Aug. 24/25|Introduction to HTML|[Join Slack and Github]|
 |2|Aug. 29/30|Introduce Github and Atom||
 |2|Aug. 31/Sept. 1|Introduce semester project options + expectations.||
 |3|Sept. 6/7/8|Build your first web page!|[First site]|
@@ -74,18 +74,23 @@ We'll be using Slack to facilitate communication about the class, but important 
 
 |--Date--|Assignment Due by 5 p.m. (Central)|Points|
 |--------|--------------------------------------|------|
-|XXX|[Slack and Github]|10|
-|XXX|[Your first site]|25|
-|XXX|[Your first styled site]|25|
-|XXX|[Met with group and created #Group-Channel]|10|
-|XXX|[Usability study]|150|
-|XXX|[Creative brief]|50|
-|XXX|[Storyboards and Mockups]|105|
-|XXX|[First Drafts]|100|
-|XXX|[Second Drafts]|100|
-|XXX|[Second Draft Critiques]|25|
-|XXX|[Final Project Presentation]|300|
-|XXX|[Participation]|100|
+|Aug. 26|[Slack and Github]|10|
+|Sept. 9|[Your first site]|25|
+|Sept. 16|[Your first styled site]|25|
+|Sept. 19|[Met with group and created #Group-Channel]|10|
+|Sept. 23|[Type and color]|50|
+|Sept. 30|[Usability study]|100|
+|Oct. 3|[Creative brief]|50|
+|Oct. 7|[Storyboards and Mockups]|75|
+|Oct. 17|[First Drafts]|75|
+|Oct. 28|[Flexbox]|50|
+|Nov. 4|[Responsive Design]|50|
+|Nov. 11|[Javascript]|20|
+|Nov. 16|[Second Drafts]|75|
+|Nov. 28|[Second Draft Critiques]|25|
+|Dec. 2|[Data and Mapping]|10|
+|Dec. 12|[Final Project Presentation]|250|
+|Dec. 12|[Participation]|100|
 
 ### Grade breakdown
 
