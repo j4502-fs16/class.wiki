@@ -66,4 +66,4 @@ If you have any questions at all, feel free to ask. :+1:
 
 ### tl;dr: 
 
-Add styles to your website (see checklist above), validate it, push it to GH-Pages, send us a link. Worth 25 points, 2.5 percent of your semester grade. 
+Add styles to your website (see checklist above), validate it, push it to GH-Pages, send us a link. Worth 35 points, 3.5 percent of your semester grade. 
