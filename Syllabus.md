@@ -63,7 +63,7 @@ We'll be using Slack to facilitate communication about the class, but important 
 |12|Nov. 9/10|jQuery|[Javascript assignment due Nov. 11]|
 |13|Nov. 14/15|Work day for second drafts|
 |13|Nov. 16/17|Present second drafts.|[Second drafts]|
-|N/A|Nov. 21-25|Thanksgiving break.Throw a party. :poultry_leg:||
+|N/A|Nov. 21-25|Thanksgiving break. Throw a party. :poultry_leg:||
 |14|Nov. 28/29|Panel of journalists/alums||[Second draft critiques]|
 |14|Nov. 30/Dec. 1|Data, mapping, new tools from Google news|[Data, mapping assignment]|
 |15|Dec. 5/6|Final questions and wrapups||
