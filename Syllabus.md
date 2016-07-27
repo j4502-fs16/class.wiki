@@ -85,7 +85,7 @@ We'll be using Slack to facilitate communication about the class, but important 
 |Oct. 17|[A9: First Drafts](https://github.com/j4502-fs16/class/wiki/Assignment-%239:-First-Drafts)|75|
 |Oct. 28|[A10: Flexbox](https://github.com/j4502-fs16/class/wiki/Assignment-%2310:-Flexbox)|50|
 |Nov. 4|[A11: Responsive Design](https://github.com/j4502-fs16/class/wiki/Assignment-%2311:-Responsive-Design)|50|
-|Nov. 11|[A12: Javascript]((https://github.com/j4502-fs16/class/wiki/Assignment-%2312:-Javascript-and-jQuery))|20|
+|Nov. 11|[A12: Javascript](https://github.com/j4502-fs16/class/wiki/Assignment-%2312:-Javascript-and-jQuery)|20|
 |Nov. 16|[A13: Second Drafts](https://github.com/j4502-fs16/class/wiki/Assignment-%2313:-Second-Drafts)|75|
 |Nov. 28|[A14: Second Draft Critiques](https://github.com/j4502-fs16/class/wiki/Assignment-%2314:-Second-Draft-Critique)|25|
 |Dec. 2|[A15: Data and Mapping](https://github.com/j4502-fs16/class/wiki/Assignment-%2315:-Data-and-Mapping)|10|
