@@ -1,6 +1,6 @@
 ## Overview
 
-This assignment will show us that you understand how to make your site responsive — that is, that it will work well on mobile, tablet and desktop sites. 
+This assignment will show us that you can use media queries, building on the Flexbox assignment to expanding your mobile site to tablet, laptop and desktop sizes.
 
 ### Due date
 
@@ -12,28 +12,27 @@ This is due by 5 p.m. on Friday, Nov. 4, 2016
 
 ### Steps to take:
 
-Make your site responsive using CSS media queries, in an external stylesheet. Your site should:
+You'll continue to build off your individual styled site. You will add CSS media queries to your site as a whole.
 
-* Demonstrate that you can make navigation work on desktop and mobile sites (ex: it becomes narrower, shifts from horizontal to vertical or vice versa, collapses into smaller size)
+As with other assignments, may need to add additional content to your site to accomplish the required tasks. This can be lorem ipsum content or actual content to make it a site that is useful for you after this class ends (a portfolio site, for example).
 
-* Allow sidebars or images to move next to main body text as the site becomes larger, and collapse back into one column as it gets smaller 
+Your site should have:
 
-* Show or hide content based on the screen size (it's better not to have content that doesn't work on mobile at all, but if you have something on the desktop size that won't work for mobile, hide it). 
+* A photo and a paragraph (this can be a sidebar) that's shown or hidden based on the size of the device that's viewing it (or in the developer tools in the browser) 
 
-* Display content well on both a mobile phone size and a desktop size 
+* at least three shifts in the appearance of the site based on the sizes you define in your media queries (this will require writing at least two separate media queries in your CSS file)
 
-* You must use an external style sheet.
+* a maximum width value set for your text so that it does not expand to fill the whole browser window at desktop size 
+
+* media queries that expand on the work you did in Flexbox (that is, your media queries shouldn't break your Flexbox work)
 
 ###Grading:
 
-Media queries (50 points). Your site must have: 
-* styled using an external style sheet — no inline styles
-* content in two columns on desktop site (it's ok if you have a header/footer outside of the columns)
-* columns centered in browser on desktop site, collapsed into one column on mobile site
-* at least one image floated in text on desktop site, collapsed into one column on mobile site 
-* text that displays well on both mobile and desktop site, styled using ems 
-* a max-width set for text (so that it doesn't stretch to the borders of the entire desktop site)  
-* two responsive breakpoints, so that there's a "large, medium and small" version of the site.
+All required content there (25 points)
+
+Coded correctly — use of media queries to accomplish the tasks listed above in your external CSS stylesheet (20 points)
+
+Code validates (5 points)
 
 Total: 50 points 
 
