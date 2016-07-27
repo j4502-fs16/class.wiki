@@ -38,36 +38,37 @@ We'll be using Slack to facilitate communication about the class, but important 
 
 |Week|--Week Of--|Topic|Due|
 |---|---|---|---|
-|1|XXX|Lecture: Intro to course, review syllabus and go over course expectations.|[Join Slack and Github]|
-|1|XXX|Lecture: Web standards||
-|2|XXX|Introduction to HTML||
-|3|XXX|Introduce semester project options + expectations. Introduce Github and Atom||
-|3|XXX|Build your first web page!|[First site]|
-|4|XXX|CSS||
-|4|XXX|Build your first styled web page!|[Styled site]|
-|5|XXX|Begin usability module.||
-|5|XXX|Usability|[Meet with group]|
-|6|XXX|Present usability test results|[Usability study presentation]|
-|6|XXX|Typography||
-|7|XXX|Type and grids|[Creative Brief]|
-|7|XXX|Color, contrast, balance.|[Storyboards and mockups]|
-|8|XXX|HTML5||
-|8|XXX|Workday for first drafts||
-|9|XXX|Present first drafts|[First drafts]|
-|9|XXX|Browser testing||
-|10|XXX|CSS3||
-|10|XXX|CSS3||
-|11|XXX|Responsive design/media queries||
-|11|XXX|Responsive design/media queries||
-|12|XXX|Javascript||
-|12|XXX|jQuery||
-|13|XXX|Work day for second drafts|
-|13|XXX|Present second drafts.|[Second drafts]|
-|14|XXX|Panel of journalists/alums||[Second draft critiques]|
-|14|XXX|Data, mapping, new tools from Google news||
-|15|XXX|Final questions and wrapups||
-|15|XXX|Final questions and wrapups||
-|Finals|12:30-2:30 p.m., Thursday, Dec. 15. OR 10 a.m.-noon Monday, December 12 |Final presentations! :heart_eyes_cat: **Attendance at the final is mandatory.**|[Final assignment]|
+|1|Aug. 22/23|Lecture: Intro to course, review syllabus and go over course expectations.|[Join Slack and Github]|
+|1|Aug. 24/25|Introduction to HTML||
+|2|Aug. 29/30|Introduce Github and Atom||
+|2|Aug. 31/Sept. 1|Introduce semester project options + expectations.||
+|3|Sept. 6/7/8|Build your first web page!|[First site]|
+|4|Sept. 12/13|CSS||
+|4|Sept. 14/15|Build your first styled web page!|[Styled site]|
+|5|Sept. 19/20|Color, contrast, balance||
+|5|Sept. 21/22|Typography|[Meet with group]|
+|6|Sept. 26/27|Usability||
+|6|Sept. 28/29|Usability|[Usability study]|
+|7|Oct. 3/4|HTML5|[Creative Brief]|
+|7|Oct. 5/6|Workday for storyboards/mockups|[Storyboards and mockups]|
+|8|Oct. 10/11|Browser testing||
+|8|Oct. 12/13|Workday for first drafts||
+|9|Oct. 17/18|Present first drafts|[First drafts]|
+|9|Oct. 19/20|Intro to Flexbox||
+|10|Oct. 24/25|Advanced Flexbox|[individual assignment tba]|
+|10|Oct. 26/27|CSS3 animations|[individual assignment tba]|
+|11|Oct. 31/Nov. 1|Responsive design/media queries||
+|11|Nov. 2/3|Responsive design/media queries||
+|12|Nov. 7/8|Javascript||
+|12|Nov. 9/10|jQuery|[individual assignment tba]|
+|13|Nov. 14/15|Work day for second drafts|
+|13|Nov. 16/17|Present second drafts.|[Second drafts]|
+|N/A|Thanksgiving Break. Throw a party. :poultry_leg:||
+|14|Nov. 28/29|Panel of journalists/alums||[Second draft critiques]|
+|14|Nov. 30/Dec. 1|Data, mapping, new tools from Google news||
+|15|Dec. 5/6|Final questions and wrapups||
+|15|Dec. 7/8|Final questions and wrapups||
+|Finals|10 a.m.-noon Monday, December 12|Final presentations! :heart_eyes_cat: **Attendance at the final is mandatory.**|[Final assignment]|
 
 ### Milestones and due dates
 
