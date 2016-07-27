@@ -36,3 +36,4 @@ If you have any questions at all, feel free to ask. :+1:
 
 ### tl;dr: 
 
+Make your site responsive using Flexbox (see checklist above), validate it, push it to GH-Pages, send us a link. Worth 50 points, 5 percent of your semester grade.
