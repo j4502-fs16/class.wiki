@@ -54,7 +54,7 @@ Total: 100 points possible
 
 Total: 150 points possible 
 
-**Total: 300 points possible for final grade**
+**Total: 250 points possible for final grade**
 
 ### tl;dr: 
 
