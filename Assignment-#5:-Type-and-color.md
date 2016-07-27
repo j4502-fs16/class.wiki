@@ -42,3 +42,4 @@ If you have any questions at all, feel free to ask. :+1:
 
 ### tl;dr: 
 
+Add fonts and colors to your website (see checklist above), validate it, push it to GH-Pages, send us a link. Worth 40 points, 4 percent of your semester grade.
