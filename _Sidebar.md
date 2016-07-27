@@ -13,6 +13,11 @@
 * [A14: Second Draft Critique](https://github.com/j4502-fs16/class/wiki/Assignment-%2314:-Second-Draft-Critique)
 * [Final Project](https://github.com/j4502-fs16/class/wiki/Final-Project)
 * [Graduate Component](https://github.com/j4502-fs16/class/wiki/Graduate-component)
+* [Self Evaluation and Group Evaluation](https://github.com/j4502-fs16/class/wiki/Self-evaluation-and-group-evaluation)
+
+***
+
+* Extra Credit TBA
 
 ***
 ### Resources
