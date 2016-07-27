@@ -28,11 +28,11 @@ Coordinate the text and link colors with the background. Think about usability a
 * Clear indication of clickable links using either color or font type.
 
 ### Grading:
-* All required content there (25 points)
+* All required content there (15 points)
 * Coded correctly — Google font code added and working, full font stacks, colors coded for the defined areas and appropriate type  (20 points)
 * Code validates (5 points)
 
-Total: 50 points
+Total: 40 points
 
 **Note: Assignments not turned in by their due date drop a letter grade for each day late.**
 
