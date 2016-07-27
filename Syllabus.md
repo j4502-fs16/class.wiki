@@ -76,9 +76,9 @@ We'll be using Slack to facilitate communication about the class, but important 
 |--------|--------------------------------------|------|
 |Aug. 26|[A1: Slack and Github]|10|
 |Sept. 9|[A2: Your first site]|25|
-|Sept. 16|[A3: Your first styled site]|25|
+|Sept. 16|[A3: Your first styled site]|35|
 |Sept. 19|[A4: Met with group and created #Group-Channel]|10|
-|Sept. 23|[A5: Type and color]|50|
+|Sept. 23|[A5: Type and color]|40|
 |Sept. 30|[A6: Usability study]|100|
 |Oct. 3|[A7: Creative brief]|50|
 |Oct. 7|[A8: Storyboards and Mockups]|75|
