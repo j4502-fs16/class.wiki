@@ -9,6 +9,7 @@
 * [A7: Creative Brief and Style Guide](https://github.com/j4502-fs16/class/wiki/Assignment-%237:-Creative-Brief-and-Style-Guide)
 * [A8: Storyboards and Mockups](https://github.com/j4502-fs16/class/wiki/Assignment-%238:-Storyboards-and-Mockups)
 * [A9: First Drafts](https://github.com/j4502-fs16/class/wiki/Assignment-%239:-First-Drafts)
+* [A13: Second Drafts](https://github.com/j4502-fs16/class/wiki/Assignment-%2313:-Second-Drafts)
 * [Graduate Component](https://github.com/j4502-fs16/class/wiki/Graduate-component)
 
 ***
