@@ -25,3 +25,4 @@
 ### Resources
 * [Syllabus](https://github.com/j4502-fs16/class/wiki/Syllabus)
 * [Class resources list](https://github.com/j4502-fs16/class/wiki/Class-Resources-List)
+* [Reading schedule](https://github.com/j4502-fs16/class/wiki/Reading-schedule)
