@@ -6,10 +6,10 @@ Krug references [Don't Make Me Think Revisited](http://www.amazon.com/gp/product
 |Aug. 22/23|Intro to class|Wielgosik, Ch. 1|
 |Aug. 24/25|Introduction to HTML and XHTML|Wielgosik, Ch. 2|
 |Aug. 29/20|Atom and Github|Wielgosik, Ch. 3; CodeAcademy, Lesson: Basic Git Workflow https://www.codecademy.com/learn/learn-git|
-|Aug. 31/Sept. 1|First webpage|CodeAcademy, HTML & CSS Unit 1 https://www.codecademy.com/learn/learn-git; Krug, Introduction and Ch. 1|
-|Sept. 6/7|First webpage|CodeAcademy, HTML & CSS Units 2 & 3 https://www.codecademy.com/learn/learn-git|
-|Sept. 12/13|CSS|CodeAcademy, HTML & CSS Unit 4 https://www.codecademy.com/learn/learn-git; Wielgosik, Ch. 5|
-|Sept. 14/15|Styled web page|CodeAcademy, HTML & CSS Unit 5 https://www.codecademy.com/learn/learn-git; Wielgosik, Ch. 7|
+|Aug. 31/Sept. 1|First webpage|CodeAcademy, HTML & CSS Unit 1 https://www.codecademy.com/learn/web; Krug, Introduction and Ch. 1|
+|Sept. 6/7|First webpage|CodeAcademy, HTML & CSS Units 2 & 3 https://www.codecademy.com/learn/web|
+|Sept. 12/13|CSS|CodeAcademy, HTML & CSS Unit 4 https://www.codecademy.com/learn/web; Wielgosik, Ch. 5|
+|Sept. 14/15|Styled web page|CodeAcademy, HTML & CSS Unit 5 https://www.codecademy.com/learn/web; Wielgosik, Ch. 7|
 |Sept. 19/20|Color, contrast, balance|Krug, Ch. 6|
 |Sept. 21/22|Typography and grids|https://ia.net/know-how/the-web-is-all-about-typography-period, http://alistapart.com/article/how-we-read, https://robinrendle.com/essays/new-web-typography/, http://alistapart.com/article/object-oriented-ux, Wielgosik, Ch. 12, Krug, Ch. 10|
 |Sept. 26/27|Usability|Krug, Ch. 2-3, http://www.niemanlab.org/2015/12/usability-overtakes-design/, http://www.poynter.org/2012/new-poynter-eyetrack-research-reveals-how-people-read-news-on-tablets/191875/|
