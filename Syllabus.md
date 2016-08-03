@@ -42,11 +42,11 @@ We'll be using Slack to facilitate communication about the class, but important 
 |1|Aug. 24/25|Introduction to HTML|[Join Slack and Github](https://github.com/j4502-fs16/class/wiki/Assignment-%231:-Join-Slack-and-Github)|
 |2|Aug. 29/30|Introduce Github and Atom||
 |2|Aug. 31/Sept. 1|Introduce semester project options + expectations.||
-|3|Sept. 6/7/8|Build your first web page!|[First site](https://github.com/j4502-fs16/class/wiki/Assignment-%232:-Build-Your-First-Website)|
+|3|Sept. 6/7/8|Build your first web page!|[First site](https://github.com/j4502-fs16/class/wiki/Assignment-%232:-Build-Your-First-Website); [Meet with group](https://github.com/j4502-fs16/class/wiki/Assignment-%234:-Meet-with-group,-create-channel)|
 |4|Sept. 12/13|CSS||
 |4|Sept. 14/15|Build your first styled web page!|[Styled site](https://github.com/j4502-fs16/class/wiki/Assignment-%233:-Your-first-styled-website)|
 |5|Sept. 19/20|Color, contrast, balance||
-|5|Sept. 21/22|Typography|[Meet with group](https://github.com/j4502-fs16/class/wiki/Assignment-%234:-Meet-with-group,-create-channel); [Type and color assignment](https://github.com/j4502-fs16/class/wiki/Assignment-%235:-Type-and-color)|
+|5|Sept. 21/22|Typography|[Type and color assignment](https://github.com/j4502-fs16/class/wiki/Assignment-%235:-Type-and-color)|
 |6|Sept. 26/27|Usability||
 |6|Sept. 28/29|Usability|[Usability study](https://github.com/j4502-fs16/class/wiki/Assignment-%236:-Usability-Study)|
 |7|Oct. 3/4|HTML5|[Creative Brief](https://github.com/j4502-fs16/class/wiki/Assignment-%237:-Creative-Brief-and-Style-Guide)|
