@@ -3,7 +3,7 @@
 This will be a live version of your site, with pages built and styles applied. It will also be the first time we get to see your sites live, and hear in class your explanations for what you've built. 
 
 ### Due date
-This assignment is due by class time on Oct. 17, 2016.
+This assignment is due by Elizabeth's class time, 3:30 p.m. on Oct. 17, 2016.
 
 ### Points possible 
 
