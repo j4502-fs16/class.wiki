@@ -138,7 +138,7 @@ Our class is held in a computer lab, and you are welcome to bring your laptop to
 #### Extra credit
 This course will have three small extra credit assignments, to be posted later in the semester. You can complete two of the three, for a total of 40 points extra credit (4 percent of your grade).
 
-### Late Work Policy
+#### Late Work Policy
 You will lose one letter grade, 10 percent of the total points possible, for each day an assignment is late. After 10 days, late work will receive no credit even if turned in. If you have an event that conflicts with an assignment due date, you may ask your instructor for an altered deadline *in advance of the due date*.
 
 #### Academic Honesty
