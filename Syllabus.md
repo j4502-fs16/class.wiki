@@ -14,7 +14,7 @@ Office: 207 Lee Hills Hall
 
 Office phone: 573-882-5057; cellphone: 573-268-5759
 
-Office hours: 11-noon Tuesdays and by appointment. Slack and email are also good ways to get me.
+Office hours: 11-noon Thursdays and by appointment. Slack and email are also good ways to get me.
 
 Email: weirr@missouri.edu
 
