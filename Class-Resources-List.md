@@ -22,6 +22,7 @@ Here you'll find a list of class resources that will help you through various as
 - [Web Design: The First 100 Years](http://idlewords.com/talks/web_design_first_100_years.htm)
 - [Discourse in Web Design](http://jasonsantamaria.com/articles/discourse-in-web-design)
 - [How Designers Destroyed the World](https://vimeo.com/68470326)
+- [Researching Design Systems](http://danielmall.com/articles/researching-design-systems/)
 
 ##Git and Github References 
 - [Git Tutorials](https://www.atlassian.com/git/tutorials/)
