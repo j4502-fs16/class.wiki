@@ -1,7 +1,5 @@
 ## Community Access Television
 
-## Faculty Funding Project
-
 ## Method M Films
 The Jonathan B. Murray Center for Documentary Journalism here at the School of Journalism has its own website now, DocJournalism.com.  That site is a place for the center to publish student documentaries, student writing, news about the program and background for prospective students.  Murray Center director Stacey Woelfel is the editor of that page and students in the program contribute content for it. 
  
