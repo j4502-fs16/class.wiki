@@ -27,4 +27,10 @@ This site would highlight the history of honor medals, current and past honorees
 
 ## Puppies for a Purpose
 
-## Public Relations Events
+## Strategic Communication Awards Show website
+
+Create a professional and engaging website that will inform students of the annual Strategic Communication Awards Show and capture and display student submissions. 
+
+Each year, typically at the end of April, Strategic Communication students and faculty gather to recognize students’ achievements from the past year, which include work such as advertisements, digital concepts/strategies, videos and PR feature stories.  The awards show is planned and executed by a group of students led by Professor Lauren Eisleben; the course falls in the PR track of Strat Comm and is an elective.  
+
+The Strategic Communication Awards Show website is the main tool used to brand and recruit for the event, as well as accept and display submissions and past winners’ work.  The website needs to be relevant and attractive to the target audience (current, former and prospective Strat Comm students), easy to navigate, and equipped to handle and display large uploads and file sizes.  Additionally, the class is expanding to accept sponsorships from advertising agencies and other media organizations, so professionalism is of the utmost importance. Contact: Lauren Eisleben     
