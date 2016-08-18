@@ -195,7 +195,7 @@ Students may also contact the Relationship & Sexual Violence Prevention (RSVP) C
 
 Both the Office for Civil Rights & Title IX and the RSVP Center can provide assistance to students who need help with academics, housing, or other issues. 
 
-Required Referral:  Mizzou employees are required to refer all incidents of sex discrimination to the Office for Civil Rights & Title IX. The Office connects students with resources and helps them decide whether they wish to file a complaint of discrimination.  To learn more, contact [title9@missouri.edu](mailto:title9@missouri.edu) or 573-882-3880, or go to [civilrights.missouri.edu](http://civilrights.missouri.edu).
+**Required Referral:** Mizzou employees are required to refer all incidents of sex discrimination to the Office for Civil Rights & Title IX. The Office connects students with resources and helps them decide whether they wish to file a complaint of discrimination. To learn more, contact [title9@missouri.edu](mailto:title9@missouri.edu) or 573-882-3880, or go to [civilrights.missouri.edu](http://civilrights.missouri.edu).
 
 #### Students with Disabilities:
 If you anticipate barriers related to the format or requirements of this course, if you have emergency medical information to share with me, or if you need to make arrangements in case the building must be evacuated, please let me know as soon as possible.
