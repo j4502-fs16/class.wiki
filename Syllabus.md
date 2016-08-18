@@ -36,7 +36,7 @@ We'll be using Slack to facilitate communication about the class, but important 
 
 ### Course schedule
 
-|Week|--Week Of--|Topic|Due|
+|Week|Class Dates|Topic|Due|
 |---|---|---|---|
 |1|Aug. 22/23|Lecture: Intro to course, review syllabus and go over course expectations.||
 |1|Aug. 24/25|Introduction to HTML|[Join Slack and Github](https://github.com/j4502-fs16/class/wiki/Assignment-%231:-Join-Slack-and-Github)|
