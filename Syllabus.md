@@ -185,8 +185,17 @@ The School of Journalism is committed to the highest standards of academic and p
 
 University of Missouri System Executive Order No. 38 lays out principles regarding the sanctity of classroom discussions at the university. The policy is described fully in Section 200.015 of the Collected Rules and Regulations. In this class, students may make audio or video recordings of course activity unless specifically prohibited by the faculty member. However, the redistribution of audio or video recordings of statements or comments from the course to individuals who are not students in the course is prohibited without the express permission of the faculty member and of any students who are recorded. Students found to have violated this policy are subject to discipline in accordance with provisions of section 200.020 of the Collected Rules and Regulations of the University of Missouri pertaining to student conduct matters.
 
-#### Title IX Information:
-The University of Missouri prohibits all forms of sex or gender discrimination, including sex-based violence.  If you or someone you know has experienced sex discrimination or been harassed or assaulted, you can get help at the Relationship & Sexual Violence Prevention (RSVP) Center, a confidential resource, at [rsvp@missouri.edu](mailto:rsvp@missouri.edu) or (573) 882-6638, or go to [www.rsvp.missouri.edu](http://www.rsvp.missouri.edu).  You can also contact the Title IX Office ([title9@missouri.edu](mailto:title9@missouri.edu) ); (573) 882-3880; or [www.title9.missouri.edu](www.title9.missouri.edu) ). Because we care about our community, Mizzou employees are required to report all incidents of sex discrimination to the Title IX Office.
+#### Office for Civil Rights & Title IX Information: 
+
+University of Missouri policies prohibit discrimination on the basis of race, color, national origin, ancestry, religion, sex, gender, gender identity, gender expression, sexual orientation, pregnancy, age, genetic information, disability and protected veteran status. Discrimination includes any form of unequal treatment such as denial of opportunities, harassment, and violence.  Sex-based violence includes rape, sexual assault, unwanted touching, stalking, dating/interpersonal violence, and sexual exploitation.
+
+If you experience discrimination, you are encouraged (but not required) to report the incident to the MU Office for Civil Rights & Title IX. Learn more about your rights and options at [civilrights.missouri.edu](http://civilrights.missouri.edu) or call 573-882-3880.  You also may make an anonymous report online.
+
+Students may also contact the Relationship & Sexual Violence Prevention (RSVP) Center, a confidential resource, for advocacy and other support related to rape or power-based personal violence at rsvp@missouri.edu or 573-882-6638, or go to [rsvp.missouri.edu](http://rsvp.missouri.edu).
+
+Both the Office for Civil Rights & Title IX and the RSVP Center can provide assistance to students who need help with academics, housing, or other issues. 
+
+Required Referral:  Mizzou employees are required to refer all incidents of sex discrimination to the Office for Civil Rights & Title IX. The Office connects students with resources and helps them decide whether they wish to file a complaint of discrimination.  To learn more, contact [title9@missouri.edu](mailto:title9@missouri.edu) or 573-882-3880, or go to civilrights.missouri.edu.
 
 #### Students with Disabilities:
 If you anticipate barriers related to the format or requirements of this course, if you have emergency medical information to share with me, or if you need to make arrangements in case the building must be evacuated, please let me know as soon as possible.
