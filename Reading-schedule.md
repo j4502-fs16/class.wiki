@@ -11,7 +11,7 @@ Krug references [Don't Make Me Think Revisited](http://www.amazon.com/gp/product
 |Sept. 12/13|CSS|CodeAcademy, HTML & CSS Unit 4 https://www.codecademy.com/learn/web; Wielgosik, Ch. 5|
 |Sept. 14/15|Styled web page|CodeAcademy, HTML & CSS Unit 5 https://www.codecademy.com/learn/web; Wielgosik, Ch. 7|
 |Sept. 19/20|Color, contrast, balance|Krug, Ch. 6|
-|Sept. 21/22|Typography and grids|https://ia.net/know-how/the-web-is-all-about-typography-period, http://alistapart.com/article/how-we-read, https://robinrendle.com/essays/new-web-typography/, http://alistapart.com/article/object-oriented-ux, Wielgosik, Ch. 12, Krug, Ch. 10|
+|Sept. 21/22|Typography and grids|https://viljamis.com/2016/typography-for-user-interfaces/, https://ia.net/know-how/the-web-is-all-about-typography-period, http://alistapart.com/article/how-we-read, https://robinrendle.com/essays/new-web-typography/, http://alistapart.com/article/object-oriented-ux, Wielgosik, Ch. 12, Krug, Ch. 10|
 |Sept. 26/27|Usability|Krug, Ch. 2-3, http://www.niemanlab.org/2015/12/usability-overtakes-design/, http://www.poynter.org/2012/new-poynter-eyetrack-research-reveals-how-people-read-news-on-tablets/191875/|
 |Sept. 28/29|Usability|https://www.youtube.com/watch?v=QckIzHC99Xc, http://alistapart.com/article/how-we-hold-our-gadgets, Krug, Ch. 9|
 |Oct. 3/4|HTML5|Krug, Ch. 7|
