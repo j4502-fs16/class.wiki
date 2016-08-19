@@ -1,5 +1,17 @@
 ## Community Access Television
 
+Columbia Access Television is a nonprofit community media center and public access television channel for Columbia. Our mission is to empower our community members and local nonprofits to use high-tech video equipment and other media technology, learn new and innovative media skills and share their diverse voices with Columbia.
+
+Our current website (columbiaaccess.tv) is outdated, both aesthetically and in ease of use. Also, throughout the year CAT members submit new, creative and local video content -- it's a wonderful asset that our nonprofit manages. We'd like to feature it more prominently on a redesigned site. 
+
+Other ideas for improvement:
+- We could give our members a portal to submit their video content directly via the website and, potentially, access their own member data (such as, when does my membership expire?, when does CAT-TV air my programs?, etc.).
+- The live stream of our channel, CAT-TV, could be more creatively integrated into the site.
+- We could include feeds from CAT social media posts -- and, in general, make the whole site more dynamic.
+- The site could feature different "channels" of content from member-submitted programming. For instance, we are just now working on blocks of programming in the following areas: local music, comedy, kid-created content, local news & opinion, etc.
+
+There are many community media centers and PEG channels throughout the U.S., and quite a few have strong websites. It would be interesting to research what other centers are doing well and gain inspiration for an updated CAT website. 
+
 ## Method M Films
 The Jonathan B. Murray Center for Documentary Journalism here at the School of Journalism has its own website now, DocJournalism.com.  That site is a place for the center to publish student documentaries, student writing, news about the program and background for prospective students.  Murray Center director Stacey Woelfel is the editor of that page and students in the program contribute content for it. 
  
