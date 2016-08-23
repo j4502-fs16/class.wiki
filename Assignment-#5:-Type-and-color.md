@@ -8,7 +8,7 @@ This is due by 5 p.m. on Friday, Sept. 23, 2016.
 
 ### Points possible
 
-50
+40
 
 ### Steps to take
 You'll build off the work you did in Assignment 2 for the styled site. 
