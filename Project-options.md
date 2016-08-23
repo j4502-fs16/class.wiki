@@ -25,6 +25,23 @@ Murray Center students will have films ready to populate the site by April 2017.
 
 ## Mindfulness in Law Society
 
+The Mindfulness in Law Society (MILS) seeks to improve the mental health and well-being of lawyers, law students, faculty, Judges, and others in the legal community across the nation by building a community of like-minded professionals and promoting mindful practices. MILS is a national organization that exists to offer centralized resources for all those seeking to create or enhance a mindfulness practice or program for themselves, their law firms, or within the legal academy. At the beginning of 2016 MILS established a temporary website through “Wordpress”. Currently, this URL www.mindfulnessinlawsociety.com redirects to: https://mindfulnessinlawsocietywordpresscom.wordpress.com/.
+
+In the coming year we expect to increase our national presence significantly. The goal of this project is to professionalize the design and upgrade the functionality of our website. We ultimately need to upgrade from the current “Wordpress” version (moving away from the Wordpress design limitations), in favor of a more robust site that offers a more dynamic interface. 
+
+Web developers will include the following tasks:
+•	Migration of all current content from the existing Wordpress site (URL above). 
+•	Integration of the Student Division of MILS (http://sites.gsu.edu/mils/) content into the new site.
+•       Collect member information online.
+•       Include a directory of members
+•       Conduct member polls
+•       Include a contact us form
+•       Have a news feed on the front page
+
+Contacts:
+Rebecca Simon – primary contact for questions related to Wordpress technicalities: rsimon@swlaw.edu 
+Richard Reuben – on site contact at Missouri, primary contact for content-related questions: ReubenR@missouri.edu
+
 ## Missouri Honor Medals
 
 The Missouri School of Journalism has awarded its Missouri Honor Medal for Distinguished Service in Journalism since 1930. Medalists are selected by the faculty of the School on the basis of lifetime or superior achievement, for distinguished service performed in such lines of journalistic endeavor as shall be selected each year for consideration.
