@@ -30,13 +30,19 @@ The Mindfulness in Law Society (MILS) seeks to improve the mental health and wel
 In the coming year we expect to increase our national presence significantly. The goal of this project is to professionalize the design and upgrade the functionality of our website. We ultimately need to upgrade from the current “Wordpress” version (moving away from the Wordpress design limitations), in favor of a more robust site that offers a more dynamic interface. 
 
 Web developers will include the following tasks:
-•	Migration of all current content from the existing Wordpress site (URL above). 
+•	Migration of all current content from the existing Wordpress site (URL above).
+ 
 •	Integration of the Student Division of MILS (http://sites.gsu.edu/mils/) content into the new site.
+
 •       Collect member information online.
-•       Include a directory of members
-•       Conduct member polls
-•       Include a contact us form
-•       Have a news feed on the front page
+
+•       Include a directory of members.
+
+•       Conduct member polls.
+
+•       Include a contact us form.
+
+•       Have a news feed on the front page.
 
 Contacts:
 Rebecca Simon – primary contact for questions related to Wordpress technicalities: rsimon@swlaw.edu 
