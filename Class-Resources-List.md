@@ -74,6 +74,7 @@ Here you'll find a list of class resources that will help you through various as
 - [Why San Francisco, part 1 (type primer)](http://martiancraft.com/blog/2015/10/why-san-francisco/)
 - [Fonts In Use](http://fontsinuse.com)
 - [A Visual Lexicon](https://robinrendle.com/essays/a-visual-lexicon/)
+- [A Few Basic Typefaces](http://fontsinuse.com/uses/14164/massimo-vignelli-s-a-few-basic-typefaces)
 - [Why do pull quotes exist on the web?](https://adactio.com/journal/11102)
 
 ## Matters of Size
