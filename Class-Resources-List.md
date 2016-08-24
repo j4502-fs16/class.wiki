@@ -23,6 +23,7 @@ Here you'll find a list of class resources that will help you through various as
 - [Discourse in Web Design](http://jasonsantamaria.com/articles/discourse-in-web-design)
 - [How Designers Destroyed the World](https://vimeo.com/68470326)
 - [Researching Design Systems](http://danielmall.com/articles/researching-design-systems/)
+- [On Writing Less Damn Code](http://www.heydonworks.com/article/on-writing-less-damn-code)
 
 ##Git and Github References 
 - [Git Tutorials](https://www.atlassian.com/git/tutorials/)
