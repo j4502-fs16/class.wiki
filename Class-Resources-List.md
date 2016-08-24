@@ -74,6 +74,7 @@ Here you'll find a list of class resources that will help you through various as
 - [Why San Francisco, part 1 (type primer)](http://martiancraft.com/blog/2015/10/why-san-francisco/)
 - [Fonts In Use](http://fontsinuse.com)
 - [A Visual Lexicon](https://robinrendle.com/essays/a-visual-lexicon/)
+- [Why do pull quotes exist on the web?](https://adactio.com/journal/11102)
 
 ## Matters of Size
 - [The Website Obesity Crisis](http://idlewords.com/talks/website_obesity.htm)
@@ -81,6 +82,7 @@ Here you'll find a list of class resources that will help you through various as
 ## Content Blocking 
 - [Content Blocking Primer](http://meyerweb.com/eric/thoughts/2015/09/19/content-blocking-primer/)
 - [Tab Closed, Didn't Read](http://tabcloseddidntread.com)
+- [Helping Users Easily Access Content on Mobile](https://webmasters.googleblog.com/2016/08/helping-users-easily-access-content-on.html)
 
 ## Bad Computing 
 - [Programming Sucks](http://www.stilldrinking.org/programming-sucks)
