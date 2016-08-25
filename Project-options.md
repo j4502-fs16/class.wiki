@@ -58,7 +58,17 @@ This site would highlight the history of honor medals, current and past honorees
 
 ## Missouri Student Media
 
-## Puppies for a Purpose
+## Puppies with Purpose
+
+Puppies with Purposes trains service dogs and is part of the CHAMP Assistance Dogs Inc. program.
+
+With text and photographs, the site should describe who we are, what we do, and how we do it. Disability awareness through education is a major mission for our members.  I would like the website to be informative concerning assistance dogs, and how they impact the lives of  individuals living with disabilities.  Many misconceptions concerning assistance dogs need to be addressed. 
+
+I would like people to visit our site frequently because they have previously enjoyed their website experience. Sensible, efficient and smooth transitions from link to link, and page to page, helps create a pleasurable experience.  The website must inspire people to support PWP (items from our wish list, or cash donations), or volunteer for PWP.  In order to make cash/credit card/check donations, our website must link to the CHAMP Assistance Dogs, Inc. website (their donation page).
+
+Current site: http://www.puppieswpurpose.com/
+
+Contact Dr. TerriAnn Tucker-Warhover
 
 ## Strategic Communication Awards Show website
 
