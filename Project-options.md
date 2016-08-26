@@ -58,6 +58,39 @@ This site would highlight the history of honor medals, current and past honorees
 
 ## Missouri Student Media
 
+**Project:** Mizzou Student Media - Collaborative Hub
+
+**Background:** Mizzou Student Media provides the voice for Mizzou students and develops diverse skillsets for media-related careers. Made up of MUTV, KCOU, and The Maneater, Mizzou Student Media has each of the outlets coming together to plan recruitment, standardized training sessions, assessment projects, collaboration with academic and extracurricular departments on projects and workshops, and most importantly, collaborative news coverage for Mizzou’s biggest news stories.
+
+**OVERALL GOALS:**
+
+* Allow for advertisements/marketing campaigns
+* Be dynamic and adaptable for mobile
+* Be minimal in design and scope
+* Highlight “Watch. Listen. Read.” media image (MUTV, KCOU, Maneater) and include links to relevant, individual station sites.  (We have a mockup of what this would look like).
+* Allow for a collaborative “Feature” to be shown on the site, while still encouraging people to view content on the individual outlet sites.
+* Allow for customization of the site by the outlets to highlight feature stories.
+* Identify ways to join each Student Media outlet, submit stories, and contact the outlets.
+* Highlight and showcase national awards and recognitions that staff receive while working at each outlet.
+
+**Communication with the outlets:**
+
+Mizzou Student Media meets weekly and has identified the collaborative website as part of its five year strategic plan.  We anticipate this website kicking off our next round of collaborative projects as the outlets continue to work together.  We would love to hear from you and invite you to the table to help figure out how best to shape our online collaboration, which will impact the next several years of Mizzou students.
+
+**MUTV:**
+
+MUTV is the University’s on campus television station that serves as a tool for students to gain real life broadcast journalism experience before entering the post-graduation journalism world.  In addition to MUTV’s seven weekly original programs and MU Tonight show, the station works together with MU Residential Life to show and stream on-demand movies and television shows to students on campus.
+
+MUTV wants the site to be able to show interactive channel schedules, connect students to monthly voting for movies, and link to [mutvstream.missouri.edu](http://mutvstream.missouri.edu) for on-demand streaming.
+
+**KCOU:**
+
+From the collaborative Mizzou Media website, KCOU would want those interested in working with/joining radio to be provided with contact information, and how to join KCOU. For example, if we had an upcoming open house, the time and place of that event would be listed on the site. During the regular course of the school year, contact information, our location, etc. would be on the site. Also, KCOU would want who we are to be concisely showcased on the site. Explaining that we are a multifaceted organization that offers more than simple radio shows (i.e. podcasting, recording studio, news, sports, live events, etc.) is vital for drawing both business interests and students into KCOU. After a brief description of the departments at KCOU, we would want to have links to our KCOU site that have more in-depth contact info, more in depth about departments etc. If possible, elements of design on the website that are visually interesting and represent who we are.
+
+**The Man-eater:**
+
+The Maneater produces print editions weekly as well as a digital daily newsletter.  The only station with reporting beats specific to news on campus, The Maneater is recognized on campus for its reporting and photography of Mizzou-focused stories.  With the addition of Move Magazine and the online daily newsletter, The Maneater hopes to continue to provide student-produced content to those that want to know more about what’s going on at Mizzou. Providing the ability to interface the daily newsletter with the collaborative site, or at least directing visitors to subscribe to the newsletter, is important.
+
 ## Puppies with Purpose
 
 Puppies with Purposes trains service dogs and is part of the CHAMP Assistance Dogs Inc. program.
