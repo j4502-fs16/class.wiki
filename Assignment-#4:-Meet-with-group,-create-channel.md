@@ -28,6 +28,8 @@ _Why set this? So you have it on the calendar and won't schedule over it_
 ### Part 4: Invite us to your channel. 
 Invite Elizabeth and Rob to your channel and @ us on Slack when you do. 
 
+You will get your points when you invite us to your channel, before the assignment deadline. 😄 
+
 ### tl;dr: 
 
 Meet with your group, jump on Slack, set up a group channel, set a weekly meeting time and send us an invite. Worth 10 points, 1 percent of your semester grade. 
