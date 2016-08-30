@@ -10,7 +10,7 @@ Other ideas for improvement:
 - We could include feeds from CAT social media posts -- and, in general, make the whole site more dynamic.
 - The site could feature different "channels" of content from member-submitted programming. For instance, we are just now working on blocks of programming in the following areas: local music, comedy, kid-created content, local news & opinion, etc.
 
-There are many community media centers and PEG channels throughout the U.S., and quite a few have strong websites. It would be interesting to research what other centers are doing well and gain inspiration for an updated CAT website. 
+There are many community media centers and PEG channels throughout the U.S., and quite a few have strong websites. It would be interesting to research what other centers are doing well and gain inspiration for an updated CAT website. Contact: Jennifer Erickson, jennifer@columbiaaccess.tv
 
 ## Method M Films
 The Jonathan B. Murray Center for Documentary Journalism here at the School of Journalism has its own website now, DocJournalism.com.  That site is a place for the center to publish student documentaries, student writing, news about the program and background for prospective students.  Murray Center director Stacey Woelfel is the editor of that page and students in the program contribute content for it. 
@@ -21,7 +21,8 @@ http://www.mongrelmedia.com
  
 http://www.grassrootsfilms.com
  
-Murray Center students will have films ready to populate the site by April 2017.  We’d like to have a framework in place in which to place information about those films when they are ready. Project contact: Stacey Woelfel
+Murray Center students will have films ready to populate the site by April 2017.  We’d like to have a framework in place in which to place information about those films when they are ready. 
+Project contact: Stacey Woelfel, woelfels@missouri.edu
 
 ## Mindfulness in Law Society
 
@@ -54,7 +55,8 @@ The Missouri School of Journalism has awarded its Missouri Honor Medal for Disti
  
 The Missouri Honor Medal has a global reputation. Nominees are elated and often speechless when they receive an invitation to come to Columbia to get their medal. The day’s activities include a master class led by each medalist and the evening banquet at which they’ll receive their medal. Various classes have used social media to promote these activities. This year, a podcast series on “excellence” will run on KBIA prior to the Oct. 18 event.
 
-This site would highlight the history of honor medals, current and past honorees and annual coverage of the honor medal banquet and master classes. It would tell those unfamiliar with the award what it's all about and allow winners and participants in the activities to see the roundup of coverage each year (like the podcasts mentioned). Project contact: 
+This site would highlight the history of honor medals, current and past honorees and annual coverage of the honor medal banquet and master classes. It would tell those unfamiliar with the award what it's all about and allow winners and participants in the activities to see the roundup of coverage each year (like the podcasts mentioned). 
+Project contact: Suzette Heiman, heimans@missouri.edu
 
 ## Missouri Student Media
 
@@ -91,6 +93,8 @@ From the collaborative Mizzou Media website, KCOU would want those interested in
 
 The Maneater produces print editions weekly as well as a digital daily newsletter.  The only station with reporting beats specific to news on campus, The Maneater is recognized on campus for its reporting and photography of Mizzou-focused stories.  With the addition of Move Magazine and the online daily newsletter, The Maneater hopes to continue to provide student-produced content to those that want to know more about what’s going on at Mizzou. Providing the ability to interface the daily newsletter with the collaborative site, or at least directing visitors to subscribe to the newsletter, is important.
 
+Project contact: Mark Johnson, JohnsMark@missouri.edu
+
 ## Puppies with Purpose
 
 Puppies with Purposes trains service dogs and is part of the CHAMP Assistance Dogs Inc. program.
@@ -101,7 +105,7 @@ I would like people to visit our site frequently because they have previously en
 
 Current site: http://www.puppieswpurpose.com/
 
-Contact Dr. TerriAnn Tucker-Warhover
+Contact Dr. TerriAnn Tucker-Warhover, tuckerwarhovert@gmail.com
 
 ## Strategic Communication Awards Show website
 
@@ -109,4 +113,5 @@ Create a professional and engaging website that will inform students of the annu
 
 Each year, typically at the end of April, Strategic Communication students and faculty gather to recognize students’ achievements from the past year, which include work such as advertisements, digital concepts/strategies, videos and PR feature stories.  The awards show is planned and executed by a group of students led by Professor Lauren Eisleben; the course falls in the PR track of Strat Comm and is an elective.  
 
-The Strategic Communication Awards Show website is the main tool used to brand and recruit for the event, as well as accept and display submissions and past winners’ work.  The website needs to be relevant and attractive to the target audience (current, former and prospective Strat Comm students), easy to navigate, and equipped to handle and display large uploads and file sizes.  Additionally, the class is expanding to accept sponsorships from advertising agencies and other media organizations, so professionalism is of the utmost importance. Contact: Lauren Eisleben     
+The Strategic Communication Awards Show website is the main tool used to brand and recruit for the event, as well as accept and display submissions and past winners’ work.  The website needs to be relevant and attractive to the target audience (current, former and prospective Strat Comm students), easy to navigate, and equipped to handle and display large uploads and file sizes.  Additionally, the class is expanding to accept sponsorships from advertising agencies and other media organizations, so professionalism is of the utmost importance. 
+Contact: Lauren Eisleben, eislebenl@missouri.edu
