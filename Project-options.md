@@ -1,3 +1,11 @@
+## Ranking the projects
+By 5 p.m. Friday, Sept. 2, send your top three preferences ranked to Rob and Elizabeth via Slack. If you have a particular reason for interest in the projects you ranked, please share with us. 
+
+Example: 1. Method M Films — I am a documentary journalism major and want to be a part of designing for this project.
+2. Columbia Access Television — I had an internship at a community television station this summer and would bring that knowledge to this project.
+3. Missouri Student Media — I worked for MUTV during my freshman and sophomore years and want to see the web presence improved.
+
+
 ## Community Access Television
 
 Columbia Access Television is a nonprofit community media center and public access television channel for Columbia. Our mission is to empower our community members and local nonprofits to use high-tech video equipment and other media technology, learn new and innovative media skills and share their diverse voices with Columbia.
