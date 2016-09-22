@@ -72,6 +72,7 @@ Here you'll find a list of class resources that will help you through various as
 - [Professional Web Typography](https://prowebtype.com)
 - [Type Connection (A Typography Dating Game)](http://www.typeconnection.com/index.php)
 - [Jason Santa Maria at AEA: "On Web Typography"](https://vimeo.com/59237572)
+- [Typograph: Scale and Rhythm](http://lamb.cc/typograph/)
 - [Why San Francisco, part 1 (type primer)](http://martiancraft.com/blog/2015/10/why-san-francisco/)
 - [Fonts In Use](http://fontsinuse.com)
 - [A Visual Lexicon](https://robinrendle.com/essays/a-visual-lexicon/)
