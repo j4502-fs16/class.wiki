@@ -40,7 +40,7 @@ After they're done with the tasks, go through your notes and see if anything nee
 
 1. A short description of the site (including a url, of course). Tell me why you chose it and how you guess most people use it. **5 POINTS**
 
-2. Your tasks/scenarios: The same for each participant. **10 POINTS**
+2. Your tasks/scenarios: The same for each participant. **5 POINTS**
 
 3. Completed Usability Report Summary form. **40 POINTS**
 
