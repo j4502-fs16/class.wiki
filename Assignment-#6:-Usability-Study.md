@@ -54,7 +54,7 @@ This includes:
 
 5. A report, in the form of a letter to be given to the organization, written conversationally and in a way that will not provoke defensiveness. Make it clear you didn't choose their site because it had problems, but because ___________ (whatever made you choose it). Summarize what you asked users to do and what you found. Use screenshots to illustrate your points. **20 POINTS**
 
-To turn this in: Combine your usability report summary form with your letter into a single file (PDF, Word, whatever). Send it to Elizabeth and Rob via DM on Slack. 
+To turn this in: Combine your usability report summary form with your letter into a single file (PDF, Word, whatever). **Make sure you put your name in the filename.** Send it to Elizabeth and Rob via DM on Slack. 
 
 Total: 100 points
 
