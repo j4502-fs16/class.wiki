@@ -36,7 +36,7 @@ On letter-sized paper, print out/scan/generate:
 
 **In your statement, you must include the one-sentence mission of your site (this should answer “ What story are you trying to tell?”)**
 
-* Must be named in this format: "group-name-A7.pdf", where group-name is your group's name.
+* Must be named in this format: "group-name-A8.pdf", where group-name is your group's name.
 
 * Upload the PDF to Slack and @ Elizabeth and Rob. We will :+1: you to tell you we got it. 
 
