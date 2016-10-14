@@ -69,7 +69,7 @@ Push your pages to Github Pages. Whatever you push, you should be ready to prese
 
 * Design (25) Do you have a color palette that is used consistently and reflects the mood of the package? Did you establish typographic styles that are used consistently? Do you have typographic hierarchy that helps me figure out what purpose each piece of type serves? Is the type all legible? Does the site feel intentionally designed, with no default type or styles? Does the design enhance the content rather than distract from it?
 
-* Validation/The Back End (5) Did you style using only CSS, keeping all styling, including positioning, out of the html? Did you use one external stylesheet for the whole site? Does every page have a title? Does your site render acceptably on various phone sizes?
+* The Back End (5) Did you style using only CSS, keeping all styling, including positioning, out of the html? Did you use one external stylesheet for the whole site? Does every page have a title? Does your site render acceptably on various phone sizes? **Your site does NOT have to validate.**
 
 Total: 75 points possible 
 
