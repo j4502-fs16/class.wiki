@@ -47,7 +47,7 @@ Push your pages to Github Pages. Whatever you push, you should be ready to prese
 
 * All positioning and styling are to be done in one external css file, not in the html. Tables should be used only if you have an actual table, not for layout. Make sure every page has a title.
 
-* Include a one-page statement about the decisions you made. If you decide to ignore some portion of your feedback from A8, defend that decision in your statement. Explain what story you're trying to tell, and how you're telling it through the design and organization of your site. Be sure to include content-based reasons for your design decisions. **Submit the one-page statement via slack by 1 p.m. April 20.**
+* Include a one-page statement about the decisions you made. If you decide to ignore some portion of your feedback from A8, defend that decision in your statement. Explain what story you're trying to tell, and how you're telling it through the design and organization of your site. Be sure to include content-based reasons for your design decisions. **Submit the one-page statement via slack by 3:30 p.m. Nov. 16.**
 
 * Test your site on multiple phones, big and small, iPhones and non-iPhones, as well as on the desktop. At a minimum, test with Chrome on a Mac and IE on a PC. In your one-page statement, mention what you learned from that, and what changes you made based on it, if any.
 
