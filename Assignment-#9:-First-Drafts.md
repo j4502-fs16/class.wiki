@@ -39,7 +39,7 @@ You'll need to build a home page, an index page that includes links to all the c
 
 Push your pages to Github Pages. Whatever you push, you should be ready to present in class. You'll present your designs in whatever section you happen to be in. 
 
-**Update to clarify:** You'll need to turn in your one-page statement by Elizabeth's class time (3:30 p.m. Monday) to us on Slack. Just upload it to your channel and @ Elizabeth and Rob to let us know you got it. 
+**Update to clarify:** You'll need to turn in your one-page statement by Elizabeth's class time (3:30 p.m. Monday) to us on Slack. Just upload it to your channel and @ Elizabeth and Rob to let us know you got it. Please include your site link in the statement. 
 
 ### Journalism, organization and design:
 
