@@ -24,7 +24,7 @@ You may need to add additional content to your site to accomplish the required t
 ### Grading:
 * All required content there (25 points)
 * Coded correctly — use of flexbox to accomplish the tasks listed above in your external CSS stylesheet (20 points)
-* Code validates (5 points) 
+* CSS validates (5 points) 
 
 Total: 50 points
 
