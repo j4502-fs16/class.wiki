@@ -19,7 +19,9 @@
 * [Final Project](https://github.com/j4502-fs16/class/wiki/Final-Project)
 * [Graduate Component](https://github.com/j4502-fs16/class/wiki/Graduate-component)
 * [Self Evaluation and Group Evaluation](https://github.com/j4502-fs16/class/wiki/Self-evaluation-and-group-evaluation)
-* Extra Credit TBA
+* [Extra Credit Assignment No. 1](https://github.com/j4502-fs16/class/wiki/Extra-credit-assignment-No.-1)
+* Extra Credit Assignment No. 2 TBA
+* Extra Credit Assignment No. 3 TBA
 
 ***
 ### Resources
