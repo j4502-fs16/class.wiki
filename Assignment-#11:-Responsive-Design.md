@@ -18,7 +18,7 @@ As with other assignments, may need to add additional content to your site to ac
 
 Your site should have:
 
-* A photo and a paragraph (this can be a sidebar) that's shown or hidden based on the size of the device that's viewing it (or in the developer tools in the browser) 
+* A photo or a paragraph (this can be a sidebar) that's shown or hidden based on the size of the device that's viewing it (or in the developer tools in the browser) 
 
 * at least three shifts in the appearance of the site based on the sizes you define in your media queries (this will require writing at least two separate media queries in your CSS file)
 
