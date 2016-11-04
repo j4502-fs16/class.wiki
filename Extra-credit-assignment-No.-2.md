@@ -4,7 +4,7 @@ We want you to spend time seeing how news outlets used interactives to tell the 
 
 We ask that you look at an interactive for the presidential race and then one for a Missouri race. You can find those interactives on national sites (Washington Post, New York Times, Vox, FiveThirtyEight, etc.) and/or state (St. Louis Post-Dispatch, Missourian, Kansas City Star, etc.) news outlets. 
 
-In your critique, talk about what works and what doesn't. Is it better on desktop or mobile? What do you learn from it? What could have been done better?
+In your critique, talk about what works and what doesn't. Is it better on desktop or mobile? What do you learn from it? What could have been done better? Make sure you illustrate with screenshots and link to the site.
 
 For your critique, we'd like you to write a post on Medium (if you're comfortable) or in a private Gist on Github sharing your thoughts about how design explains the Missouri primary. 
 
