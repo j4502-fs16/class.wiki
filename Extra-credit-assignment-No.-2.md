@@ -10,7 +10,7 @@ For your critique, we'd like you to write a post on Medium (if you're comfortabl
 
 ##tl;dr:
 
-Extra credit. Write about the prompt above on Medium or in a private Gist; send the link to Elizabeth and Rob on Slack. Due by 11:59 p.m. Sunday, Nov. 13. Worth 20 points, 2% of your grade
+Extra credit. Write about the prompt above on Medium or in a private Gist; send the link to Elizabeth and Rob on Slack. Due by 11:59 p.m. Sunday, Nov. 13. Worth 20 points, 2% of your grade. (Note: if you use a private Gist, see [this handy guide](http://markdowntutorial.com) to Markdown formatting.)
 
 ##Note:
 
