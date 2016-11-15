@@ -14,12 +14,19 @@ This assignment is due by 5 p.m. on Monday, Nov. 28, 2016.
 Elizabeth and Rob will assign project teams to critique other teams' sites. So, once you have your assignment, hit the link to your assigned group below and look at the site. Treat this like you did for your usability assignment: put yourself in the mindset of a user who's coming to this to _________ (whatever their site does). Pick a thing or two to do, then do them, and then write feedback based on what you saw. 
 
 Here are the assignments. Remember this is an individual assignment, but we're assigning who critiques who based on teams. 
+
 Cat-tv critiques Honor Medal
+
 Honor Medal critiques Method M
+
 Method M critiques MILS
+
 MILS critiques Puppies 
+
 Puppies critiques StratComm
+
 StratComm critiques StudentMedia
+
 StudentMedia critiques CAT-TV
 
 Here are the class project websites: 
