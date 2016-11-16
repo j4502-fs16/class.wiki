@@ -31,7 +31,19 @@ StudentMedia critiques CAT-TV
 
 Here are the class project websites: 
 
-* TBA
+CAT-TV [https://j4502-fs16.github.io/cat-tv/index.html#]
+
+Missouri Honor Medals [https://j4502-fs16.github.io/missourihonormedals/index.html]
+
+Method M Films [https://j4502-fs16.github.io/Method-M-Films/index.html]
+
+Mindfulness in Law [https://j4502-fs16.github.io/legally-mindful/about.html]
+
+Puppies with Purpose [https://j4502-fs16.github.io/puppieswithpurpose/index.html]
+
+StratComm [https://j4502-fs16.github.io/stratcommawards/index.html]
+
+Missouri Student Media [https://j4502-fs16.github.io/missouristudentmedia/index.html]
 
 Do: 
 
