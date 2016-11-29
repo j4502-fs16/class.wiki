@@ -4,7 +4,7 @@ The final draft of your site should incorporate all the feedback you've gotten u
 
 ### Due date
 
-This assignment is due during our class final time, 10 a.m.-noon Monday, Dec. 12. **Attendance at the final is mandatory. You may only be excused from the final due to another scheduled final at the same time.**
+This assignment is due during our class final time, 10 a.m.-noon Monday, Dec. 12. **Attendance at the final is mandatory. You may only be excused from the final due to another scheduled final at the same time.** Our final will be held in Smith Forum (200 RJI, the large conference room on the second floor). 
 
 ### Points possible 
 
