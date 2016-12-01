@@ -21,7 +21,7 @@
 * [Self Evaluation and Group Evaluation](https://github.com/j4502-fs16/class/wiki/Self-evaluation-and-group-evaluation)
 * [Extra Credit Assignment No. 1](https://github.com/j4502-fs16/class/wiki/Extra-credit-assignment-No.-1)
 * [Extra Credit Assignment No. 2] (https://github.com/j4502-fs16/class/wiki/Extra-credit-assignment-No.-2)
-* Extra Credit Assignment No. 3 TBA
+* [Extra Credit Assignment No. 3 TBA] (https://github.com/j4502-fs16/class/wiki/Extra-credit-assignment-no.-3)
 
 ***
 ### Resources
