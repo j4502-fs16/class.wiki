@@ -25,8 +25,8 @@ Try to agree on a weekly hour or so that your group can meet. You won't meet at 
 
 _Why set this? So you have it on the calendar and won't schedule over it_
 
-### Part 4: Invite us to your channel. 
-Invite Elizabeth and Rob to your channel and @ us on Slack when you do. 
+### Part 4: Invite me to your channel. 
+Invite Rob to your channel and @ me on Slack when you do. 
 
 You will get your points when you invite us to your channel, before the assignment deadline. 😄 
 
