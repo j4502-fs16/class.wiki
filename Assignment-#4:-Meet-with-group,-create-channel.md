@@ -4,7 +4,7 @@ This is an easy set of points, with only two steps.
 
 ### Due date
 
-This is due by 10 p.m. on Sunday, Sept. 11, 2016
+This is due by 10 p.m. on Sunday, Feb. 5.
 
 ### Points possible 
 
