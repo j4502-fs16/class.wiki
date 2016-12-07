@@ -6,7 +6,7 @@ Your site at this stage should be designed for mobile only. In Assignment 10, we
 
 ### Due date
 
-This is due by 5 p.m. on Friday, Sept. 16, 2016 
+This is due by 5 p.m. on Friday, Feb. 3, 2017 
 
 ### Points possible
 
@@ -58,7 +58,7 @@ Total: 35 points
 
 ###Turning it in
 
-Send your link from Github Pages to Elizabeth and Rob via DM on Slack. 
+Send your link from Github Pages to Rob via DM on Slack. 
 
 **Note: Assignments not turned in by deadline will drop a letter grade for each day late.**
 
@@ -66,4 +66,4 @@ If you have any questions at all, feel free to ask. :+1:
 
 ### tl;dr: 
 
-Add styles to your website (see checklist above), validate it, push it to GH-Pages, send us a link. Worth 35 points, 3.5 percent of your semester grade. 
+Add styles to your website (see checklist above), validate it, push it to GH-Pages, send me a link. Worth 35 points, 3.5 percent of your semester grade. 
